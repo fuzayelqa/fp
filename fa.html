@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahim Alam | Lead Media Buyer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,800;1,200;1,800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .mesh-bg {
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(16, 185, 129, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(34, 211, 238, 0.1) 0%, transparent 50%);
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-emerald-500/30 selection:text-emerald-400">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-500 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800 py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-black tracking-tighter bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">FAHIM ALAM</span>
+                <span class="text-[10px] tracking-[0.3em] text-slate-500 font-bold uppercase">Lead Media Buyer</span>
+            </div>
+            <div class="hidden lg:flex space-x-8">
+                <a href="#home" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Home</a>
+                <a href="#about" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Profile</a>
+                <a href="#expertise" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Expertise</a>
+                <a href="#experience" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Experience</a>
+                <a href="#impact" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Impact</a>
+                <a href="#tools" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Tools</a>
+                <a href="#education" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Education</a>
+                <a href="#contact" class="text-[11px] font-bold text-slate-400 hover:text-emerald-400 uppercase tracking-widest transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden mesh-bg">
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal space-y-8 order-2 lg:order-1">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-bold uppercase tracking-widest">
+                    <span class="w-2 h-2 bg-emerald-400 rounded-full animate-ping"></span>
+                    Scaling $1M+ Ad Budgets
+                </div>
+                <h1 class="text-6xl md:text-8xl font-black tracking-tight leading-[0.9]">
+                    PRECISION <br><span class="bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent italic">MEDIA BUYING</span>
+                </h1>
+                <p class="text-xl text-slate-400 max-w-xl leading-relaxed font-light">
+                    Managing over $1M+ in Facebook ad spend with a focus on high-yield search arbitrage and advanced bidding strategies.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#contact" class="px-8 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black rounded-xl transition-all text-center">GET IN TOUCH</a>
+                    <div class="px-8 py-4 bg-slate-900 border border-slate-800 rounded-xl flex items-center justify-center gap-2 text-slate-300">
+                        <span>Sylhet, Bangladesh</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reveal order-1 lg:order-2 flex justify-center relative group">
+                <div class="relative w-full max-w-[450px] aspect-[4/5] bg-slate-900 rounded-[2.5rem] border-2 border-slate-800 overflow-hidden shadow-2xl transition-all duration-500 group-hover:border-emerald-500/50">
+                    <img id="heroImage" src="fahim.jpeg" class="w-full h-full object-cover">
+                    
+                    <div class="absolute inset-0 bg-[linear-gradient(rgba(2,6,23,0.2)_1px,transparent_1px),linear-gradient(90deg,rgba(2,6,23,0.2)_1px,transparent_1px)] bg-[size:30px_30px] pointer-events-none"></div>
+                    
+                    <!-- Stats Overlay -->
+                    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 w-[85%] bg-slate-950/80 backdrop-blur-md p-5 rounded-2xl border border-white/10 flex justify-between animate-float">
+                        <div class="flex flex-col">
+                            <span class="text-[10px] text-emerald-400 font-bold uppercase tracking-widest">Ad Spend</span>
+                            <span class="text-2xl font-black">$1M+</span>
+                        </div>
+                        <div class="flex flex-col text-right">
+                            <span class="text-[10px] text-cyan-400 font-bold uppercase tracking-widest">ROI</span>
+                            <span class="text-2xl font-black">30%+</span>
+                        </div>
+                    </div>
+
+                    <!-- Upload Trigger -->
+                    <label class="absolute top-4 right-4 p-3 bg-emerald-500 text-slate-950 rounded-full cursor-pointer shadow-xl hover:scale-110 transition-transform active:scale-95">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                        <input type="file" class="hidden" onchange="previewImage(this)">
+                    </label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Profile Summary -->
+    <section id="about" class="py-32">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
+            <div class="reveal space-y-6">
+                <h2 class="text-4xl md:text-5xl font-bold italic">Data-Driven Media Buying for High-Performance Results.</h2>
+                <p class="text-slate-400 text-xl leading-relaxed">
+                    Lead Media Buyer at Anolipi Digital managing over $1M+ in advertising budgets. Expert in leveraging cutting-edge scaling tools and data-driven insights.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-6">
+                <div class="reveal p-8 bg-slate-900 border border-slate-800 rounded-3xl text-center group hover:border-emerald-500/50 transition-all">
+                    <span class="text-4xl font-black block mb-2 gradient-text">$1M+</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Spend Managed</span>
+                </div>
+                <div class="reveal p-8 bg-slate-900 border border-slate-800 rounded-3xl text-center group hover:border-cyan-500/50 transition-all" style="transition-delay: 0.1s;">
+                    <span class="text-4xl font-black block mb-2 gradient-text">$1.3M+</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Revenue Generated</span>
+                </div>
+                <div class="reveal p-8 bg-slate-900 border border-slate-800 rounded-3xl text-center group hover:border-emerald-500/50 transition-all" style="transition-delay: 0.2s;">
+                    <span class="text-4xl font-black block mb-2 gradient-text">30%+</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">ROI Benchmark</span>
+                </div>
+                <div class="reveal p-8 bg-slate-900 border border-slate-800 rounded-3xl text-center group hover:border-cyan-500/50 transition-all" style="transition-delay: 0.3s;">
+                    <span class="text-4xl font-black block mb-2 gradient-text">2024</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">CSE Degree</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Expertise -->
+    <section id="expertise" class="py-32 bg-slate-900/30">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="reveal text-5xl font-black italic mb-16 uppercase tracking-tighter">Strategic Arsenal</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="reveal p-10 bg-slate-900 border border-slate-800 rounded-[2.5rem] hover:bg-slate-800/50 transition-all">
+                    <h3 class="text-2xl font-bold mb-4 italic text-emerald-400">Advanced Bidding</h3>
+                    <p class="text-slate-400">Expert-level control over Bid Cap, Cost Cap, and Minimum ROAS strategies.</p>
+                </div>
+                <div class="reveal p-10 bg-slate-900 border border-slate-800 rounded-[2.5rem] hover:bg-slate-800/50 transition-all" style="transition-delay: 0.1s;">
+                    <h3 class="text-2xl font-bold mb-4 italic text-cyan-400">Search Arbitrage</h3>
+                    <p class="text-slate-400">Bridging high-intent user traffic to high-payout search networks at scale.</p>
+                </div>
+                <div class="reveal p-10 bg-slate-900 border border-slate-800 rounded-[2.5rem] hover:bg-slate-800/50 transition-all" style="transition-delay: 0.2s;">
+                    <h3 class="text-2xl font-bold mb-4 italic text-blue-400">Campaign Stack</h3>
+                    <p class="text-slate-400">Automation of bidding and placement optimization using professional tools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Experience Timeline -->
+    <section id="experience" class="py-32">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="reveal text-3xl font-bold mb-16 italic border-l-4 border-emerald-500 pl-6 uppercase tracking-widest text-slate-500">Career Experience</h2>
+            <div class="space-y-12">
+                <div class="reveal relative pl-12 border-l border-slate-800 pb-12 last:pb-0">
+                    <div class="absolute top-0 -left-[5px] w-[9px] h-[9px] bg-emerald-500 rounded-full shadow-[0_0_10px_#10b981]"></div>
+                    <div class="bg-slate-900/50 p-8 rounded-3xl border border-slate-800">
+                        <span class="text-emerald-400 font-bold uppercase tracking-widest text-xs">2023 - Present</span>
+                        <h3 class="text-2xl font-bold mt-2">Lead Media Buyer</h3>
+                        <p class="text-slate-100 font-medium italic mb-4">Anolipi Digital</p>
+                        <p class="text-slate-400 leading-relaxed">Managing multi-million dollar ad accounts and overseeing day-to-day advertising operations.</p>
+                    </div>
+                </div>
+                <div class="reveal relative pl-12 border-l border-slate-800 pb-12 last:pb-0">
+                    <div class="absolute top-0 -left-[5px] w-[9px] h-[9px] bg-cyan-500 rounded-full shadow-[0_0_10px_#22d3ee]"></div>
+                    <div class="bg-slate-900/50 p-8 rounded-3xl border border-slate-800">
+                        <span class="text-cyan-400 font-bold uppercase tracking-widest text-xs">2021 - 2023</span>
+                        <h3 class="text-2xl font-bold mt-2">Senior Media Buyer</h3>
+                        <p class="text-slate-400 leading-relaxed">Monitored key performance metrics and identified scaling opportunities for high-budget accounts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Major Impact -->
+    <section id="impact" class="py-32 bg-emerald-500/[0.03]">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="reveal text-5xl font-black italic mb-20">IMPACT AT SCALE</h2>
+            <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+                <div class="reveal p-12 bg-slate-900 rounded-[3rem] border border-slate-800">
+                    <span class="text-7xl font-black text-emerald-400 block mb-4">100%</span>
+                    <span class="text-xl font-bold uppercase tracking-widest text-slate-500">Budget Efficiency</span>
+                </div>
+                <div class="reveal p-12 bg-slate-900 rounded-[3rem] border border-slate-800">
+                    <span class="text-7xl font-black text-cyan-400 block mb-4">$1.3M</span>
+                    <span class="text-xl font-bold uppercase tracking-widest text-slate-500">Revenue Impact</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Tools Section -->
+    <section id="tools" class="py-32">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="reveal text-sm font-bold text-slate-600 uppercase tracking-[0.5em] mb-12 italic">High-Frequency Tooling</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="reveal px-10 py-6 bg-slate-900/50 border border-slate-800 rounded-2xl text-lg font-bold text-slate-400 hover:text-emerald-400 transition-all cursor-default">Maximixer</div>
+                <div class="reveal px-10 py-6 bg-slate-900/50 border border-slate-800 rounded-2xl text-lg font-bold text-slate-400 hover:text-emerald-400 transition-all cursor-default" style="transition-delay: 0.1s;">Cortex</div>
+                <div class="reveal px-10 py-6 bg-slate-900/50 border border-slate-800 rounded-2xl text-lg font-bold text-slate-400 hover:text-emerald-400 transition-all cursor-default" style="transition-delay: 0.2s;">Tarzo</div>
+                <div class="reveal px-10 py-6 bg-slate-900/50 border border-slate-800 rounded-2xl text-lg font-bold text-slate-400 hover:text-emerald-400 transition-all cursor-default" style="transition-delay: 0.3s;">Pubpower</div>
+                <div class="reveal px-10 py-6 bg-slate-900/50 border border-slate-800 rounded-2xl text-lg font-bold text-slate-400 hover:text-emerald-400 transition-all cursor-default" style="transition-delay: 0.4s;">Minit Media</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Education & Languages -->
+    <section id="education" class="py-32 bg-slate-900/30">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <div class="reveal p-12 bg-slate-900 rounded-[3rem] border border-slate-800">
+                <h3 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-2">Education</h3>
+                <h4 class="text-3xl font-bold italic mb-4">B.Sc in CSE</h4>
+                <p class="text-slate-400 text-lg leading-relaxed">Leading University, Sylhet. Focusing on technical data optimization for marketing algorithms.</p>
+            </div>
+            <div class="reveal p-12 bg-slate-900 rounded-[3rem] border border-slate-800">
+                <h3 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-2">Communication</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between border-b border-slate-800 pb-2"><span class="font-bold">Bengali</span> <span class="text-slate-500 italic">Native</span></div>
+                    <div class="flex justify-between border-b border-slate-800 pb-2"><span class="font-bold">English</span> <span class="text-slate-500 italic">Professional</span></div>
+                    <div class="flex justify-between border-b border-slate-800 pb-2"><span class="font-bold">Spanish/German</span> <span class="text-slate-500 italic">Basic</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="reveal bg-slate-900 rounded-[4rem] p-12 md:p-24 border border-slate-800 shadow-2xl grid lg:grid-cols-2 gap-16">
+                <div class="space-y-12">
+                    <h2 class="text-6xl font-black italic tracking-tighter leading-none">LET'S <br><span class="text-emerald-400 text-7xl">CONNECT.</span></h2>
+                    <div class="space-y-4 text-lg">
+                        <p class="text-slate-300"><strong>Email:</strong> hello.fahimalom@gmail.com</p>
+                        <p class="text-slate-300"><strong>Phone:</strong> +8801316305023</p>
+                        <p class="text-slate-300"><strong>Location:</strong> Pathantula, Sylhet</p>
+                    </div>
+                </div>
+                <form class="space-y-6" onsubmit="event.preventDefault()">
+                    <input type="text" placeholder="Name" class="w-full bg-slate-800 border-none rounded-2xl px-8 py-5 focus:ring-2 focus:ring-emerald-500 outline-none transition-all">
+                    <input type="email" placeholder="Email" class="w-full bg-slate-800 border-none rounded-2xl px-8 py-5 focus:ring-2 focus:ring-emerald-500 outline-none transition-all">
+                    <textarea rows="4" placeholder="Project details" class="w-full bg-slate-800 border-none rounded-2xl px-8 py-5 focus:ring-2 focus:ring-emerald-500 outline-none transition-all"></textarea>
+                    <button class="w-full py-6 bg-emerald-500 text-slate-950 font-black rounded-2xl text-xl hover:bg-emerald-400 transition-all uppercase tracking-widest">Send Message</button>
+                </form>
+            </div>
+            
+            <footer class="mt-20 pt-10 border-t border-slate-900 text-center text-slate-600 text-[10px] font-bold uppercase tracking-[0.3em]">
+                &copy; 2025 FAHIM ALAM. ALL RIGHTS RESERVED.
+            </footer>
+        </div>
+    </section>
+
+    <script>
+        // Scroll Reveal Logic
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Image Preview Logic
+        function previewImage(input) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    document.getElementById('heroImage').src = e.target.result;
+                }
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+    </script>
+</body>
+</html>
